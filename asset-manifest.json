@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/base-under-development/static/css/main.6221dba3.css",
+    "main.js": "/base-under-development/static/js/main.08acb0c9.js",
+    "index.html": "/base-under-development/index.html",
+    "main.6221dba3.css.map": "/base-under-development/static/css/main.6221dba3.css.map",
+    "main.08acb0c9.js.map": "/base-under-development/static/js/main.08acb0c9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6221dba3.css",
+    "static/js/main.08acb0c9.js"
+  ]
+}
